@@ -311,3 +311,20 @@ select.input {
 .article-sections {
   margin: 0;
 }
+
+/* Jarak rapi antar alert, grid card, dan panel di halaman detail (Drug, Disease, dll) */
+.page-content > .alert,
+.page-content > .article-sections,
+.page-content > .panel {
+  margin-top: 16px;
+}
+
+/* Jika jumlah card di dalam grid ganjil, card terakhir otomatis selebar penuh */
+.article-sections > .article-section:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+/* Jarak antara teks dan tombol di dalam panel kalkulator */
+.page-content > .panel .btn {
+  margin-top: 12px;
+}
