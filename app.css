@@ -300,3 +300,14 @@ form[data-form="settings"] .btn {
 select.input {
   padding-right: 32px;
 }
+
+.article-layout > article {
+  display: grid;
+  gap: 18px;
+  align-content: start;
+}
+
+.article-layout > article > .panel,
+.article-sections {
+  margin: 0;
+}
