@@ -711,7 +711,6 @@
     const item = stase(id);
     if (!item) return notFound();
     const topics = allDiseases().filter((d) => d.stase === id);
-    const skills = C.skills.filter((d) => d.stase === id);
     const guides = C.guides.filter((d) => d.stase === id);
     return (
       pageHeader(
@@ -728,7 +727,7 @@
       '<section class="panel"><p class="eyebrow">KOMPETENSI & ORIENTASI</p><h2>Fokus pembelajaran</h2><p>' +
       esc(item.focus) +
       '</p><p class="muted">Gunakan supervisi klinis, pedoman institusi, dan kewenangan mahasiswa. Konten ini adalah ringkasan belajar, bukan protokol klinis.</p></section>' +
-      '<div class="content-grid"><section class="panel"><div class="panel-heading"><div><p class="eyebrow">DISEASE LIBRARY</p><h2>Materi penyakit</h2></div><span class="count-badge">' +
+      '<section class="panel"><div class="panel-heading"><div><p class="eyebrow">DISEASE LIBRARY</p><h2>Materi penyakit</h2></div><span class="count-badge">' +
       topics.length +
       "</span></div>" +
       (topics
@@ -748,24 +747,7 @@
         )
         .join("") ||
         '<p class="empty-note">Belum ada materi di rotasi ini.</p>') +
-      '</section><section class="panel"><div class="panel-heading"><div><p class="eyebrow">CLINICAL SKILLS</p><h2>Checklist keterampilan</h2></div></div>' +
-      skills
-        .map(
-          (skill) =>
-            '<a class="list-row" href="#/skills/' +
-            skill.id +
-            '"><span class="list-symbol">' +
-            ICONS.clipboard +
-            "</span><span><b>" +
-            esc(skill.name) +
-            "</b><small>" +
-            esc(skill.goal) +
-            "</small></span>" +
-            rowArrow() +
-            "</a>",
-        )
-        .join("") +
-      "</section></div>" +
+      "</section>" +
       '<section class="panel"><div class="panel-heading"><div><p class="eyebrow">ON-CALL QUICK GUIDE</p><h2>Panduan klinis</h2></div></div>' +
       guides
         .map(
