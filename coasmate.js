@@ -26,6 +26,8 @@
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m6 18 12-12M6 6l12 12" /></svg>',
     arrowRight:
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" /></svg>',
+    chevronRight:
+      '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" /></svg>',
     arrowLeft:
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" /></svg>',
     arrowUpRight:
@@ -234,6 +236,13 @@
       ">" +
       label +
       "</button>"
+    );
+  }
+  function rowArrow() {
+    return (
+      '<span class="row-arrow" aria-hidden="true">' +
+      ICONS.chevronRight +
+      "</span>"
     );
   }
   function progressBar(value, label) {
@@ -579,7 +588,9 @@
           esc((stase(lastItem.stase) || {}).short || "") +
           " · " +
           esc(last[1].date || "") +
-          "</small></span></a>"
+          "</small></span>" +
+          rowArrow() +
+          "</a>"
         : '<p class="empty-note">Materi yang dibuka akan muncul di sini.</p>') +
       '</section><section class="panel"><div class="panel-heading"><div><p class="eyebrow">ROTASI</p><h2>Progress belajar</h2></div><a href="#/progress">Detail</a></div>' +
       progressBar(
@@ -607,7 +618,9 @@
                 esc(item.name) +
                 "</b><small>" +
                 esc(item.summary) +
-                "</small></span></a>",
+                "</small></span>" +
+                rowArrow() +
+                "</a>",
             )
             .join("")
         : '<p class="empty-note">Belum ada materi untuk rotasi ini.</p>') +
@@ -634,9 +647,9 @@
                   ][state.skillProgress[item.id].status]
                 : "Belum dipelajari",
             ) +
-            "</small></span><span class=\"row-arrow\" aria-hidden=\"true\">" +
-            ICONS.arrowRight +
-            "</span></a>",
+            "</small></span>" +
+            rowArrow() +
+            "</a>",
         )
         .join("") ||
         '<p class="empty-note">Semua skill rotasi ini sudah dicatat kompeten.</p>') +
@@ -654,7 +667,9 @@
                 (item.urgency === "time" ? "SEGERA" : "PANDUAN") +
                 "</span><b>" +
                 esc(item.name) +
-                "</b></a>",
+                "</b>" +
+                rowArrow() +
+                "</a>",
             )
             .join("")
         : '<p class="empty-note">Pilih rotasi untuk melihat panduan yang relevan.</p>') +
@@ -727,7 +742,9 @@
             esc(d.name) +
             "</b><small>" +
             esc(d.summary) +
-            "</small></span></a>",
+            "</small></span>" +
+            rowArrow() +
+            "</a>",
         )
         .join("") ||
         '<p class="empty-note">Belum ada materi di rotasi ini.</p>') +
@@ -743,7 +760,9 @@
             esc(skill.name) +
             "</b><small>" +
             esc(skill.goal) +
-            "</small></span></a>",
+            "</small></span>" +
+            rowArrow() +
+            "</a>",
         )
         .join("") +
       "</section></div>" +
@@ -759,7 +778,9 @@
             (guide.urgency === "time" ? "SEGERA" : "PANDUAN") +
             "</span><b>" +
             esc(guide.name) +
-            "</b></a>",
+            "</b>" +
+            rowArrow() +
+            "</a>",
         )
         .join("") +
       "</section>"
@@ -1040,7 +1061,9 @@
                         ][state.skillProgress[skill.id].status]
                       : "Belum dipelajari",
                   ) +
-                  "</small></span></a>",
+                  "</small></span>" +
+                  rowArrow() +
+                  "</a>",
               )
               .join("") +
             "</section>"
@@ -1728,7 +1751,9 @@
             value.wrong +
             " salah dari " +
             value.total +
-            " jawaban</small></span></a>",
+            " jawaban</small></span>" +
+            rowArrow() +
+            "</a>",
         )
         .join("") ||
         '<p class="empty-note">Kerjakan soal untuk melihat analisis topik.</p>') +
@@ -1800,7 +1825,9 @@
             esc(item.name) +
             "</b><small>" +
             esc(item.type) +
-            "</small></span></a>",
+            "</small></span>" +
+            rowArrow() +
+            "</a>",
         )
         .join("") ||
         '<p class="empty-note">Belum ada bookmark. Simpan materi dari halaman detail.</p>') +
@@ -1907,7 +1934,9 @@
             "</b><small>" +
             esc(item.type) +
             (stase(item.stase) ? " · " + esc(stase(item.stase).name) : "") +
-            "</small></span></a>",
+            "</small></span>" +
+            rowArrow() +
+            "</a>",
         )
         .join("") +
       (results.length
