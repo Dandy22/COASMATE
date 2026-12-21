@@ -12,8 +12,7 @@ window.COAS_CONTENT = {
     { id: "psikiatri", name: "Psikiatri", short: "Jiwa", focus: "Wawancara psikiatri, status mental, penilaian risiko, dan komunikasi terapeutik." },
     { id: "ikm", name: "Ilmu Kesehatan Masyarakat", short: "IKM", focus: "Promosi kesehatan, epidemiologi, pencegahan, dan pelayanan kesehatan primer." },
     { id: "anestesi", name: "Anestesiologi", short: "Anestesi", focus: "Penilaian pra-anestesi, keselamatan jalan napas, analgesia, dan resusitasi." },
-    { id: "radiologi", name: "Radiologi", short: "Radiologi", focus: "Pemilihan modalitas, pendekatan sistematis membaca citra, dan keselamatan radiasi." },
-    { id: "forensik", name: "Forensik dan Medikolegal", short: "Forensik", focus: "Dokumentasi medis, pemeriksaan sesuai kewenangan, etik, dan aspek medikolegal." }
+    { id: "radiologi", name: "Radiologi", short: "Radiologi", focus: "Pemilihan modalitas, pendekatan sistematis membaca citra, dan keselamatan radiasi." }
   ],
   diseases: [
     { id: "dm2", stase: "ipd", name: "Diabetes Melitus Tipe 2", summary: "Hiperglikemia kronis akibat gangguan sekresi insulin, kerja insulin, atau keduanya.", sections: {
