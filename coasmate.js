@@ -363,7 +363,7 @@
         C.skills.map((x) => ({
           name: x.name,
           type: "Keterampilan",
-          stase: x.stase,
+          stase: "",
           path: "skills/" + x.id,
           keywords: x.goal,
         })),
@@ -529,7 +529,6 @@
     const pending = C.skills
       .filter(
         (item) =>
-          item.stase === rotation.id &&
           (!state.skillProgress[item.id] ||
             state.skillProgress[item.id].status < 5),
       )
@@ -652,7 +651,7 @@
             "</a>",
         )
         .join("") ||
-        '<p class="empty-note">Semua skill rotasi ini sudah dicatat kompeten.</p>') +
+        '<p class="empty-note">Semua Clinical Skill sudah dicatat kompeten.</p>') +
       "</section></div>" +
       '<section class="panel"><div class="panel-heading"><div><p class="eyebrow">QUICK ACCESS</p><h2>Panduan jaga rotasi</h2></div><a href="#/oncall">Semua panduan</a></div>' +
       (guides.length
@@ -919,9 +918,7 @@
         note: "",
       };
       return (
-        '<p class="breadcrumb"><a href="#/skills">Clinical Skills</a> / ' +
-        esc((stase(item.stase) || {}).short || "") +
-        "</p>" +
+        '<p class="breadcrumb"><a href="#/skills">Clinical Skills Checklist</a></p>' +
         pageHeader("CLINICAL SKILLS CHECKLIST", item.name, item.goal) +
         '<div class="content-grid"><section class="panel"><h2>Panduan keterampilan</h2>' +
         sections([
@@ -969,8 +966,7 @@
         '</textarea></label><p class="small-muted">Status kompeten hanya dicatat setelah penilaian pembimbing.</p><button class="btn btn-primary" type="submit">Simpan progress</button></form></div>'
       );
     }
-    const filter = route.query.get("stase") || "";
-    const list = C.skills.filter((item) => !filter || item.stase === filter);
+    const list = C.skills;
     const competent = list.filter(
       (item) => (state.skillProgress[item.id] || {}).status === 5,
     ).length;
@@ -978,81 +974,40 @@
       pageHeader(
         "PRACTICE & COMPETENCY",
         "Clinical Skills Checklist",
-        "Catat paparan dan progres keterampilan. Kompetensi hanya diakui setelah dinilai pembimbing.",
+        "Katalog keterampilan klinis mandiri. Kompetensi hanya diakui setelah dinilai pembimbing.",
       ) +
-      '<form class="filter-row" data-form="skill-filter"><label>Stase<select name="stase" class="input"><option value="">Semua stase</option>' +
-      C.stases
+      '<section class="panel"><div class="panel-heading"><h2>Daftar keterampilan</h2><span class="count-badge">' +
+      list.length +
+      " keterampilan</span></div>" +
+      progressBar(percent(competent, list.length), "Kompetensi terverifikasi") +
+      list
         .map(
-          (s) =>
-            '<option value="' +
-            s.id +
-            '" ' +
-            (filter === s.id ? "selected" : "") +
-            ">" +
-            esc(s.name) +
-            "</option>",
+          (skill) =>
+            '<a class="list-row" href="#/skills/' +
+            skill.id +
+            '"><span class="list-symbol">' +
+            ICONS.clipboard +
+            "</span><span><b>" +
+            esc(skill.name) +
+            "</b><small>" +
+            esc(
+              (state.skillProgress[skill.id] || {}).status
+                ? [
+                    "",
+                    "Belum dipelajari",
+                    "Teori dipelajari",
+                    "Sudah mengamati",
+                    "Dengan supervisi",
+                    "Dinilai kompeten",
+                  ][state.skillProgress[skill.id].status]
+                : "Belum dipelajari",
+            ) +
+            "</small></span>" +
+            rowArrow() +
+            "</a>",
         )
         .join("") +
-      '</select></label><span class="muted">' +
-      competent +
-      " / " +
-      list.length +
-      " kompeten</span></form>" +
-      '<section class="panel">' +
-      progressBar(percent(competent, list.length), "Kompetensi terverifikasi") +
-      "</section>" +
-      '<div class="content-grid">' +
-      C.stases
-        .filter((s) => !filter || s.id === filter)
-        .map((s) => {
-          const group = list.filter((skill) => skill.stase === s.id);
-          return (
-            '<section class="panel"><div class="panel-heading"><div><p class="eyebrow">' +
-            esc(s.short) +
-            "</p><h2>" +
-            esc(s.name) +
-            "</h2></div>" +
-            pill(
-              group.filter(
-                (skill) => (state.skillProgress[skill.id] || {}).status === 5,
-              ).length +
-                "/" +
-                group.length,
-              "soft",
-            ) +
-            "</div>" +
-            group
-              .map(
-                (skill) =>
-                  '<a class="list-row" href="#/skills/' +
-                  skill.id +
-                  '"><span class="list-symbol">' +
-                  ICONS.clipboard +
-                  "</span><span><b>" +
-                  esc(skill.name) +
-                  "</b><small>" +
-                  esc(
-                    (state.skillProgress[skill.id] || {}).status
-                      ? [
-                          "",
-                          "Belum dipelajari",
-                          "Teori dipelajari",
-                          "Sudah mengamati",
-                          "Dengan supervisi",
-                          "Dinilai kompeten",
-                        ][state.skillProgress[skill.id].status]
-                      : "Belum dipelajari",
-                  ) +
-                  "</small></span>" +
-                  rowArrow() +
-                  "</a>",
-              )
-              .join("") +
-            "</section>"
-          );
-        })
-        .join("") +
-      "</div>"
+      "</section>"
     );
   }
   function oncallPage(id) {
@@ -1694,15 +1649,11 @@
       '</b><small>Soal dikerjakan</small></article><article class="stat-card"><b>' +
       errors +
       "</b><small>Jawaban salah</small></article></section>" +
-      '<div class="content-grid"><section class="panel"><h2>Progress per stase</h2>' +
+      '<div class="content-grid"><section class="panel"><h2>Progress materi per stase</h2>' +
       C.stases
         .map((s) => {
           const list = allDiseases().filter((d) => d.stase === s.id);
           const read = list.filter((d) => state.read[d.id]).length;
-          const skills = C.skills.filter((skill) => skill.stase === s.id);
-          const completed = skills.filter(
-            (skill) => (state.skillProgress[skill.id] || {}).status === 5,
-          ).length;
           return (
             '<div class="stase-progress"><div><b>' +
             esc(s.name) +
@@ -1710,17 +1661,23 @@
             read +
             "/" +
             list.length +
-            " materi · " +
-            completed +
-            "/" +
-            skills.length +
-            " kompetensi</small></div>" +
+            " materi</small></div>" +
             progressBar(percent(read, list.length), "Materi dibaca") +
             "</div>"
           );
         })
         .join("") +
-      '</section><section class="panel"><h2>Topik untuk diulang</h2>' +
+      '</section><section class="panel"><h2>Progress Clinical Skill</h2><p class="muted">' +
+      stats.skillDone +
+      " dari " +
+      stats.totalSkills +
+      " keterampilan dinilai kompeten oleh pembimbing.</p>" +
+      progressBar(
+        percent(stats.skillDone, stats.totalSkills),
+        "Kompetensi terverifikasi",
+      ) +
+      "</section></div>" +
+      '<section class="panel"><h2>Topik untuk diulang</h2>' +
       (Object.entries(topics)
         .sort((a, b) => b[1].wrong - a[1].wrong)
         .map(
@@ -1739,7 +1696,7 @@
         )
         .join("") ||
         '<p class="empty-note">Kerjakan soal untuk melihat analisis topik.</p>') +
-      "</section></div>" +
+      "</section>" +
       '<section class="panel"><div class="panel-heading"><h2>Riwayat ujian</h2><a href="#/qbank">Mulai ujian</a></div>' +
       (state.exams
         .slice()
@@ -2364,17 +2321,11 @@
       go("qbank?mode=" + quiz.mode + "&ids=" + ids.join(","));
       return;
     }
-    if (
-      kind === "disease-filter" ||
-      kind === "skill-filter" ||
-      kind === "guide-filter"
-    ) {
+    if (kind === "disease-filter" || kind === "guide-filter") {
       const prefix =
         kind === "disease-filter"
           ? "stase"
-          : kind === "skill-filter"
-            ? "skills"
-            : "oncall";
+          : "oncall";
       go(prefix + (data.get("stase") ? "?stase=" + data.get("stase") : ""));
       return;
     }
