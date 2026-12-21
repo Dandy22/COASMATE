@@ -13,8 +13,7 @@
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg>',
     skills:
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25Z" /></svg>',
-    drug:
-      '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 0 1-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 0 1 4.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0 1 12 15a9.065 9.065 0 0 0-6.23-.693L5 14.5m14.8.8 1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0 1 12 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" /></svg>',
+    drug: '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 0 1-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 0 1 4.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0 1 12 15a9.065 9.065 0 0 0-6.23-.693L5 14.5m14.8.8 1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0 1 12 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" /></svg>',
     bookmark:
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0 1 11.186 0Z" /></svg>',
     settings:
@@ -23,6 +22,8 @@
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" /></svg>',
     panelRight:
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" /></svg>',
+    xMark:
+      '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m6 18 12-12M6 6l12 12" /></svg>',
     arrowRight:
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" /></svg>',
     arrowLeft:
@@ -31,24 +32,18 @@
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5 19.5 4.5m0 0H8.25m11.25 0v11.25" /></svg>',
     search:
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.35-4.35m1.35-5.15a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z" /></svg>',
-    menu:
-      '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5m-16.5 5.25h16.5m-16.5 5.25h16.5" /></svg>',
-    sun:
-      '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" /></svg>',
-    moon:
-      '<svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 1 0 12 12 9 9 0 1 1-12-12Z" /></svg>',
+    menu: '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5m-16.5 5.25h16.5m-16.5 5.25h16.5" /></svg>',
+    sun: '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" /></svg>',
+    moon: '<svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 1 0 12 12 9 9 0 1 1-12-12Z" /></svg>',
     userCircle:
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.964 0a9 9 0 1 0-11.964 0m11.964 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg>',
     logout:
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15m3 0 3-3m0 0-3-3m3 3H9.75" /></svg>',
-    star:
-      '<svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m11.48 3.499 2.013 4.078 4.502.655a1.125 1.125 0 0 1 .623 1.918l-3.257 3.175.769 4.485a1.125 1.125 0 0 1-1.632 1.186L12 16.75l-4.498 2.246a1.125 1.125 0 0 1-1.632-1.186l.769-4.485-3.257-3.175a1.125 1.125 0 0 1 .623-1.918l4.502-.655 2.013-4.078a1.125 1.125 0 0 1 2.019 0Z" /></svg>',
+    star: '<svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m11.48 3.499 2.013 4.078 4.502.655a1.125 1.125 0 0 1 .623 1.918l-3.257 3.175.769 4.485a1.125 1.125 0 0 1-1.632 1.186L12 16.75l-4.498 2.246a1.125 1.125 0 0 1-1.632-1.186l.769-4.485-3.257-3.175a1.125 1.125 0 0 1 .623-1.918l4.502-.655 2.013-4.078a1.125 1.125 0 0 1 2.019 0Z" /></svg>',
     starOutline:
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m11.48 3.499 2.013 4.078 4.502.655a1.125 1.125 0 0 1 .623 1.918l-3.257 3.175.769 4.485a1.125 1.125 0 0 1-1.632 1.186L12 16.75l-4.498 2.246a1.125 1.125 0 0 1-1.632-1.186l.769-4.485-3.257-3.175a1.125 1.125 0 0 1 .623-1.918l4.502-.655 2.013-4.078a1.125 1.125 0 0 1 2.019 0Z" /></svg>',
     clipboard:
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25ZM6.75 12h.008v.008H6.75V12Zm0 3h.008v.008H6.75V15Zm0 3h.008v.008H6.75V18Z" /></svg>',
-    checkCircle:
-      '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg>',
     bookOpen:
       '<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg>',
     sparkles:
@@ -64,8 +59,7 @@
       '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M11.25 4.533A9.707 9.707 0 0 0 6 3a9.735 9.735 0 0 0-3.25.555.75.75 0 0 0-.5.707v14.25a.75.75 0 0 0 1 .707A8.237 8.237 0 0 1 6 18.75c1.995 0 3.823.707 5.25 1.886V4.533ZM12.75 20.636A8.214 8.214 0 0 1 18 18.75c.966 0 1.89.166 2.75.47a.75.75 0 0 0 1-.708V4.262a.75.75 0 0 0-.5-.707A9.735 9.735 0 0 0 18 3a9.707 9.707 0 0 0-5.25 1.533v16.103Z"/></svg>',
     skills:
       '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M7.502 6h7.128A3.375 3.375 0 0 1 18 9.375v9.375a3 3 0 0 0 3-3V6.108c0-1.505-1.125-2.811-2.664-2.94a48.972 48.972 0 0 0-.673-.05A3 3 0 0 0 15 1.5h-1.5a3 3 0 0 0-2.663 1.618c-.225.015-.45.032-.673.05C8.662 3.295 7.554 4.542 7.502 6ZM13.5 3A1.5 1.5 0 0 0 12 4.5h4.5A1.5 1.5 0 0 0 15 3h-1.5Z" clip-rule="evenodd"/><path fill-rule="evenodd" d="M3 9.375C3 8.339 3.84 7.5 4.875 7.5h9.75c1.036 0 1.875.84 1.875 1.875v11.25c0 1.035-.84 1.875-1.875 1.875h-9.75A1.875 1.875 0 0 1 3 20.625V9.375ZM6 12a.75.75 0 0 1 .75-.75h.008a.75.75 0 0 1 .75.75v.008a.75.75 0 0 1-.75.75H6.75a.75.75 0 0 1-.75-.75V12Zm2.25 0a.75.75 0 0 1 .75-.75h3.75a.75.75 0 0 1 0 1.5H9a.75.75 0 0 1-.75-.75ZM6 15a.75.75 0 0 1 .75-.75h.008a.75.75 0 0 1 .75.75v.008a.75.75 0 0 1-.75.75H6.75a.75.75 0 0 1-.75-.75V15Zm2.25 0a.75.75 0 0 1 .75-.75h3.75a.75.75 0 0 1 0 1.5H9a.75.75 0 0 1-.75-.75ZM6 18a.75.75 0 0 1 .75-.75h.008a.75.75 0 0 1 .75.75v.008a.75.75 0 0 1-.75.75H6.75a.75.75 0 0 1-.75-.75V18Zm2.25 0a.75.75 0 0 1 .75-.75h3.75a.75.75 0 0 1 0 1.5H9a.75.75 0 0 1-.75-.75Z" clip-rule="evenodd"/></svg>',
-    drug:
-      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M10.5 3.798v5.02a3 3 0 0 1-.879 2.121l-2.377 2.377a9.845 9.845 0 0 1 5.091 1.013 8.315 8.315 0 0 0 5.713.636l.285-.071-3.954-3.955a3 3 0 0 1-.879-2.121v-5.02a23.614 23.614 0 0 0-3 0Zm4.5.138a.75.75 0 0 0 .093-1.495A24.837 24.837 0 0 0 12 2.25a25.048 25.048 0 0 0-3.093.191A.75.75 0 0 0 9 3.936v4.882a1.5 1.5 0 0 1-.44 1.06l-6.293 6.294c-1.62 1.621-.903 4.475 1.471 4.88 2.686.46 5.447.698 8.262.698 2.816 0 5.576-.239 8.262-.697 2.373-.406 3.092-3.26 1.47-4.881L15.44 9.879A1.5 1.5 0 0 1 15 8.818V3.936Z" clip-rule="evenodd"/></svg>',
+    drug: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M10.5 3.798v5.02a3 3 0 0 1-.879 2.121l-2.377 2.377a9.845 9.845 0 0 1 5.091 1.013 8.315 8.315 0 0 0 5.713.636l.285-.071-3.954-3.955a3 3 0 0 1-.879-2.121v-5.02a23.614 23.614 0 0 0-3 0Zm4.5.138a.75.75 0 0 0 .093-1.495A24.837 24.837 0 0 0 12 2.25a25.048 25.048 0 0 0-3.093.191A.75.75 0 0 0 9 3.936v4.882a1.5 1.5 0 0 1-.44 1.06l-6.293 6.294c-1.62 1.621-.903 4.475 1.471 4.88 2.686.46 5.447.698 8.262.698 2.816 0 5.576-.239 8.262-.697 2.373-.406 3.092-3.26 1.47-4.881L15.44 9.879A1.5 1.5 0 0 1 15 8.818V3.936Z" clip-rule="evenodd"/></svg>',
     bookmark:
       '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M6.32 2.577a49.255 49.255 0 0 1 11.36 0c1.497.174 2.57 1.46 2.57 2.93V21a.75.75 0 0 1-1.085.67L12 18.089l-7.165 3.583A.75.75 0 0 1 3.75 21V5.507c0-1.47 1.073-2.756 2.57-2.93Z" clip-rule="evenodd"/></svg>',
     settings:
@@ -97,7 +91,13 @@
     },
   ];
   const emptyState = () => ({
-    profile: { name: "", email: "", rotation: "ipd", theme: "light", collapsed: false },
+    profile: {
+      name: "",
+      email: "",
+      rotation: "ipd",
+      theme: "light",
+      collapsed: false,
+    },
     read: {},
     mastered: {},
     bookmarks: [],
@@ -135,11 +135,56 @@
   function save() {
     try {
       localStorage.setItem(STORE, JSON.stringify(state));
+      return true;
     } catch (error) {
       notice =
         "Penyimpanan browser penuh atau diblokir. Perubahan ini mungkin tidak tersimpan.";
       console.error("CoasMate: gagal menyimpan data.", error);
+      return false;
     }
+  }
+
+  function showActionModal(title, message, okText, onConfirm) {
+    if (!window.antd?.Modal?.confirm || !window.React?.createElement) {
+      notice =
+        "Modal Ant Design tidak dapat dimuat. Periksa koneksi internet, lalu muat ulang halaman.";
+      console.error("CoasMate: Ant Design Modal tidak tersedia.");
+      render();
+      return;
+    }
+
+    const icon = window.React.createElement(
+      "span",
+      { className: "coasmate-confirm-icon", "aria-hidden": "true" },
+      window.React.createElement(
+        "span",
+        { className: "coasmate-confirm-icon-center" },
+        window.React.createElement(
+          "svg",
+          { viewBox: "0 0 24 24", fill: "none", focusable: "false" },
+          window.React.createElement("path", {
+            d: "m5 12.5 4.5 4.5L19 7",
+            stroke: "currentColor",
+            strokeWidth: 3,
+            strokeLinecap: "round",
+            strokeLinejoin: "round",
+          }),
+        ),
+      ),
+    );
+    window.antd.Modal.confirm({
+      title,
+      content: message,
+      icon,
+      okText,
+      cancelText: "Batal",
+      centered: true,
+      className: "coasmate-action-modal",
+      width: 600,
+      closable: false,
+      maskClosable: false,
+      onOk: onConfirm,
+    });
   }
 
   function esc(value) {
@@ -375,12 +420,12 @@
                 path +
                 '" title="' +
                 esc(label) +
-                  '">' +
-                  '<span class="nav-icon nav-icon-outline">' +
-                  ICONS[icon] +
-                  '</span><span class="nav-icon nav-icon-filled">' +
-                  (ICONS_FILL[icon] || ICONS[icon]) +
-                  '</span><span class="nav-label">' +
+                '">' +
+                '<span class="nav-icon nav-icon-outline">' +
+                ICONS[icon] +
+                '</span><span class="nav-icon nav-icon-filled">' +
+                (ICONS_FILL[icon] || ICONS[icon]) +
+                '</span><span class="nav-label">' +
                 esc(label) +
                 "</span></a>",
             )
@@ -389,7 +434,7 @@
       )
       .join("");
     return (
-      '<aside class="sidebar" id="sidebar"><a class="brand" href="#/"><span class="brand-mark">C</span><span><b>CoasMate</b><small>Your Clinical Learning Companion</small></span></a>' +
+      '<aside class="sidebar" id="sidebar"><a class="brand" href="#/" aria-label="CoasMate beranda"><img class="brand-logo brand-logo-full" src="img/logokoas.svg" alt="CoasMate"><img class="brand-logo brand-logo-small" src="img/logokecil.png" alt=""></a>' +
       '<nav class="nav-scroll">' +
       groups +
       '</nav><div class="sidebar-footer"><div class="rotation-mini"><span class="tiny-label">ROTASI AKTIF</span><b>' +
@@ -403,12 +448,20 @@
           (state.profile.collapsed ? "Perlebar menu" : "Ciutkan menu") +
           '"',
       ) +
+      button(
+        "mobile-menu",
+        ICONS.xMark,
+        "collapse-btn mobile-sidebar-close",
+        'title="Tutup navigasi" aria-label="Tutup navigasi" aria-expanded="true"',
+      ) +
       "</div></aside>"
     );
   }
   function header() {
     return (
-      '<header class="topbar"><div class="topbar-inner"><button class="mobile-menu" type="button" data-action="mobile-menu" aria-label="Buka navigasi">' + ICONS.menu + '</button>' +
+      '<header class="topbar"><div class="topbar-inner"><button class="mobile-menu" type="button" data-action="mobile-menu" aria-label="Buka navigasi" aria-expanded="false">' +
+      ICONS.menu +
+      "</button>" +
       '<div class="header-rotation"><span>ROTASI AKTIF</span><b>' +
       esc((stase(state.profile.rotation) || {}).name || "Pilih rotasi") +
       "</b></div>" +
@@ -498,7 +551,7 @@
       "</span><b>" +
       stats.answered +
       '</b><small>Soal dikerjakan</small></article><article class="stat-card"><span class="stat-icon">' +
-      ICONS.checkCircle +
+      ICONS.dashboard +
       "</span><b>" +
       (stats.answered ? stats.accuracy + "%" : "—") +
       '</b><small>Akurasi jawaban</small></article><article class="stat-card"><span class="stat-icon">' +
@@ -518,7 +571,9 @@
       (lastItem
         ? '<a class="list-row" href="#/disease/' +
           lastItem.id +
-          '"><span class="list-symbol">' + ICONS.bookOpen + '</span><span><b>' +
+          '"><span class="list-symbol">' +
+          ICONS.bookOpen +
+          "</span><span><b>" +
           esc(lastItem.name) +
           "</b><small>" +
           esc((stase(lastItem.stase) || {}).short || "") +
@@ -546,7 +601,9 @@
               (item) =>
                 '<a class="list-row" href="#/disease/' +
                 item.id +
-                '"><span class="list-symbol">' + ICONS.bookOpen + '</span><span><b>' +
+                '"><span class="list-symbol">' +
+                ICONS.bookOpen +
+                "</span><span><b>" +
                 esc(item.name) +
                 "</b><small>" +
                 esc(item.summary) +
@@ -560,7 +617,9 @@
           (item) =>
             '<a class="list-row" href="#/skills/' +
             item.id +
-            '"><span class="list-symbol">' + ICONS.checkCircle + '</span><span><b>' +
+            '"><span class="list-symbol">' +
+            ICONS.clipboard +
+            "</span><span><b>" +
             esc(item.name) +
             "</b><small>" +
             esc(
@@ -575,7 +634,9 @@
                   ][state.skillProgress[item.id].status]
                 : "Belum dipelajari",
             ) +
-            "</small></span></a>",
+            "</small></span><span class=\"row-arrow\" aria-hidden=\"true\">" +
+            ICONS.arrowRight +
+            "</span></a>",
         )
         .join("") ||
         '<p class="empty-note">Semua skill rotasi ini sudah dicatat kompeten.</p>') +
@@ -660,7 +721,9 @@
           (d) =>
             '<a class="list-row" href="#/disease/' +
             d.id +
-            '"><span class="list-symbol">' + ICONS.bookOpen + '</span><span><b>' +
+            '"><span class="list-symbol">' +
+            ICONS.bookOpen +
+            "</span><span><b>" +
             esc(d.name) +
             "</b><small>" +
             esc(d.summary) +
@@ -674,7 +737,9 @@
           (skill) =>
             '<a class="list-row" href="#/skills/' +
             skill.id +
-            '"><span class="list-symbol">' + ICONS.checkCircle + '</span><span><b>' +
+            '"><span class="list-symbol">' +
+            ICONS.clipboard +
+            "</span><span><b>" +
             esc(skill.name) +
             "</b><small>" +
             esc(skill.goal) +
@@ -758,7 +823,7 @@
             "</h3><p>" +
             esc(item.summary) +
             "</p><small>" +
-            (state.read[item.id] ? "✓ Sudah dibaca" : "Materi belajar") +
+            (state.read[item.id] ? "Sudah dibaca" : "Materi belajar") +
             "</small></a>",
         )
         .join("") +
@@ -802,13 +867,15 @@
         '<div class="header-actions">' +
           button(
             "bookmark",
-            isBookmarked ? ICONS.star + " Tersimpan" : ICONS.starOutline + " Simpan",
+            isBookmarked
+              ? ICONS.star + " Tersimpan"
+              : ICONS.starOutline + " Simpan",
             "btn btn-soft",
             'data-key="disease:' + item.id + '"',
           ) +
           button(
             "mark-read",
-            state.read[item.id] ? "✓ Sudah dibaca" : "Tandai dibaca",
+            state.read[item.id] ? "Sudah dibaca" : "Tandai dibaca",
             "btn btn-primary",
             'data-id="' + item.id + '"',
           ) +
@@ -830,7 +897,7 @@
       '</section><section class="panel"><p class="eyebrow">PERSONAL PROGRESS</p>' +
       button(
         "mastered",
-        state.mastered[item.id] ? "✓ Sudah dikuasai" : "Tandai dikuasai",
+        state.mastered[item.id] ? "Sudah dikuasai" : "Tandai dikuasai",
         "btn btn-soft full-width",
         'data-id="' + item.id + '"',
       ) +
@@ -956,7 +1023,9 @@
                 (skill) =>
                   '<a class="list-row" href="#/skills/' +
                   skill.id +
-                  '"><span class="list-symbol">' + ICONS.checkCircle + '</span><span><b>' +
+                  '"><span class="list-symbol">' +
+                  ICONS.clipboard +
+                  "</span><span><b>" +
                   esc(skill.name) +
                   "</b><small>" +
                   esc(
@@ -1076,7 +1145,9 @@
           item.class,
           button(
             "bookmark",
-            bookmarked ? ICONS.star + " Tersimpan" : ICONS.starOutline + " Simpan",
+            bookmarked
+              ? ICONS.star + " Tersimpan"
+              : ICONS.starOutline + " Simpan",
             "btn btn-soft",
             'data-key="drug:' + item.id + '"',
           ),
@@ -1336,7 +1407,9 @@
       (mode === "exam" && !done
         ? button(
             "quiz-flag",
-            quiz.flags[current.id] ? ICONS.star + " Ditandai" : ICONS.starOutline + " Tandai review",
+            quiz.flags[current.id]
+              ? ICONS.star + " Ditandai"
+              : ICONS.starOutline + " Tandai review",
             "btn btn-soft",
           )
         : "") +
@@ -1736,7 +1809,7 @@
   }
   function loginPage() {
     return (
-      '<div class="auth-layout"><section class="auth-card"><span class="brand-mark">C</span><p class="eyebrow">AKUN PEMBELAJARAN</p><h1>Masuk ke CoasMate</h1><p class="muted">Gunakan email untuk menyimpan identitas profil di perangkat ini.</p>' +
+      '<div class="auth-layout"><section class="auth-card"><img class="auth-logo" src="img/logokoas.svg" alt="CoasMate"><p class="eyebrow">AKUN PEMBELAJARAN</p><h1>Masuk ke CoasMate</h1><p class="muted">Gunakan email untuk menyimpan identitas profil di perangkat ini.</p>' +
       '<form class="auth-form" data-form="login"><label>Email<input class="input" name="email" type="email" autocomplete="email" required placeholder="Input your Gmail address"></label><label>Password<input class="input" name="password" type="password" autocomplete="current-password" required minlength="6" placeholder="Input your password"></label><button class="btn btn-primary full-width" type="submit">Masuk</button></form>' +
       "</section></div>"
     );
@@ -1827,7 +1900,9 @@
           (item) =>
             '<a class="list-row" href="#/' +
             item.path +
-            '"><span class="list-symbol">' + ICONS.search + '</span><span><b>' +
+            '"><span class="list-symbol">' +
+            ICONS.search +
+            "</span><span><b>" +
             esc(item.name) +
             "</b><small>" +
             esc(item.type) +
@@ -1899,10 +1974,7 @@
           location.hash = "#/login";
         }
         root.innerHTML =
-          '<main class="auth-page">' +
-          showNotice() +
-          loginPage() +
-          "</main>";
+          '<main class="auth-page">' + showNotice() + loginPage() + "</main>";
         return;
       }
       if (route.parts[0] === "login") {
@@ -1915,12 +1987,13 @@
         (state.profile.collapsed ? "sidebar-collapsed" : "") +
         '">' +
         sidebar() +
+        '<button class="mobile-backdrop" type="button" data-action="mobile-menu" aria-label="Tutup navigasi" aria-hidden="true" tabindex="-1"></button>' +
         '<div class="main-shell">' +
         header() +
         '<main class="page-content">' +
         showNotice() +
         content +
-        '</main><footer class="footer">CoasMate · Materi edukasi untuk pembelajaran dengan supervisi klinis.</footer></div></div>';
+        '</main><footer class="footer"></footer></div></div>';
       if (route.parts[0] === "qbank" && route.query.get("mode") === "exam") {
         timerHandle = setInterval(() => {
           const el = document.getElementById("quiz-timer");
@@ -1945,7 +2018,15 @@
     if (!target) return;
     const action = target.dataset.action;
     if (action === "mobile-menu") {
-      document.querySelector(".app-shell")?.classList.toggle("mobile-open");
+      const shell = document.querySelector(".app-shell");
+      const isOpen = shell?.classList.toggle("mobile-open") || false;
+      root.querySelectorAll('[data-action="mobile-menu"]').forEach((button) => {
+        button.setAttribute("aria-expanded", String(isOpen));
+        button.setAttribute(
+          "aria-label",
+          isOpen ? "Tutup navigasi" : "Buka navigasi",
+        );
+      });
       return;
     }
     if (action === "collapse") {
@@ -1991,11 +2072,36 @@
     }
     if (action === "mark-read" || action === "mastered") {
       const id = target.dataset.id;
-      if (action === "mark-read")
-        state.read[id] = { at: Date.now(), date: today() };
-      else state.mastered[id] = !state.mastered[id];
-      save();
-      render();
+      const itemName = disease(id)?.name || "Materi";
+      const isReadAction = action === "mark-read";
+      const isMastered = Boolean(state.mastered[id]);
+      const title = isReadAction
+        ? "Tandai Sudah Dibaca"
+        : isMastered
+          ? "Batalkan Status Penguasaan"
+          : "Tandai Sudah Dikuasai";
+      const message = isReadAction
+        ? 'Apakah kamu yakin ingin menandai "' + itemName + '" sudah dibaca?'
+        : isMastered
+          ? 'Apakah kamu yakin ingin menghapus status penguasaan "' +
+            itemName +
+            '"?'
+          : 'Apakah kamu yakin ingin menandai "' +
+            itemName +
+            '" sudah dikuasai?';
+      const okText = isReadAction
+        ? "Sudah dibaca"
+        : isMastered
+          ? "Batalkan"
+          : "Dikuasai";
+
+      showActionModal(title, message, okText, () => {
+        if (isReadAction)
+          state.read[id] = { at: Date.now(), date: today() };
+        else state.mastered[id] = !state.mastered[id];
+        save();
+        render();
+      });
       return;
     }
     if (action === "quiz-answer" && quiz) {
@@ -2195,8 +2301,7 @@
         return;
       }
       state.profile.email = email;
-      if (!state.profile.name)
-        state.profile.name = email.split("@")[0];
+      if (!state.profile.name) state.profile.name = email.split("@")[0];
       save();
       notice = "Berhasil masuk di perangkat ini.";
       go("");
