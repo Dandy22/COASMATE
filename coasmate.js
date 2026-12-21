@@ -794,26 +794,28 @@
       '</select></label><span class="muted">' +
       list.length +
       " materi tersedia</span></form>" +
-      '<section class="rotation-grid">' +
-      C.stases
-        .map(
-          (item) =>
-            '<a class="rotation-card" href="#/stase/' +
-            item.id +
-            '"><span class="rotation-abbr">' +
-            esc(item.short) +
-            "</span><b>" +
-            esc(item.name) +
-            "</b><p>" +
-            esc(item.focus) +
-            '</p><span class="rotation-progress">' +
-            allDiseases().filter((d) => d.stase === item.id).length +
-            " materi</span></a>",
-        )
-        .join("") +
-      "</section>" +
+      (filter
+        ? ""
+        : '<section class="rotation-grid">' +
+          C.stases
+            .map(
+              (item) =>
+                '<a class="rotation-card" href="#/stase/' +
+                item.id +
+                '"><span class="rotation-abbr">' +
+                esc(item.short) +
+                "</span><b>" +
+                esc(item.name) +
+                "</b><p>" +
+                esc(item.focus) +
+                '</p><span class="rotation-progress">' +
+                allDiseases().filter((d) => d.stase === item.id).length +
+                " materi</span></a>",
+            )
+            .join("") +
+          "</section>") +
       '<section class="disease-grid">' +
-      list
+      (list
         .map(
           (item) =>
             '<a class="disease-card" href="#/disease/' +
@@ -828,7 +830,8 @@
             (state.read[item.id] ? "Sudah dibaca" : "Materi belajar") +
             "</small></a>",
         )
-        .join("") +
+        .join("") ||
+        '<p class="empty-note">Belum ada materi untuk filter ini.</p>') +
       "</section>"
     );
   }
@@ -1068,7 +1071,7 @@
         .join("") +
       '</select></label><span class="muted">Panduan edukasi · bukan pengganti protokol IGD</span></form>' +
       '<section class="guide-grid">' +
-      guides
+      (guides
         .map(
           (item) =>
             '<a class="guide-card" href="#/oncall/' +
@@ -1085,7 +1088,8 @@
             esc(item.redflags) +
             '</p><span class="text-link">Buka panduan</span></a>',
         )
-        .join("") +
+        .join("") ||
+        '<p class="empty-note">Belum ada panduan untuk stase ini.</p>') +
       "</section>"
     );
   }
@@ -2411,6 +2415,14 @@
 
   root.addEventListener("change", (event) => {
     const target = event.target;
+    if (
+      target.matches(
+        'form[data-form="disease-filter"] select, form[data-form="guide-filter"] select',
+      )
+    ) {
+      target.form.requestSubmit();
+      return;
+    }
     if (target.matches("[data-note]")) {
       state.notes[target.dataset.note] = target.value;
       save();

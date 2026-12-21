@@ -597,8 +597,8 @@ button { color: inherit; }
 .article-sections > .article-section:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .article-aside { position: sticky; top: 89px; }
 .article-aside .panel { padding: 16px; }
-.quick-links { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 9px; }
-.quick-links .btn { font-size: 10px; }
+.quick-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 7px; margin-top: 9px; }
+.quick-links .btn { width: 100%; justify-content: center; min-width: 0; font-size: 10px; }
 .reference-list { padding-left: 18px; color: var(--muted); font-size: 11px; }
 .small-muted { display: block; margin-top: 10px; color: var(--muted); font-size: 10px; }
 .breadcrumb { margin: -7px 0 12px; color: var(--muted); font-size: 10px; }
